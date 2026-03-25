@@ -23,10 +23,10 @@ The project models an insurance policy using a multi-state framework and applies
 
 ## My Contribution
 This was a group project completed with other students. My contribution focused on:
-- analysis
-- simulation development
-- testing
-- interpretation of results
+- simulation and valuation work in R
+- testing sensitivity to changes in transition intensities
+- analysing the impact on disability, death, and sickness benefit values
+- interpreting outputs from the multi-state model
 
 ## Skills Demonstrated
 - R programming
